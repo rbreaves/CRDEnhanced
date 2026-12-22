@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project_id": "github.com/rbreaves/crdenhanced",
+  "name": "CRDEnhanced",
+  "stages": [
+    "backlog",
+    "next",
+    "in_progress",
+    "testing",
+    "done"
+  ],
+  "qa": "optional"
+}
